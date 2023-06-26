@@ -228,6 +228,73 @@ namespace cherrys_construction_mvc.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogCategory", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("BlogCategories");
+                });
+
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogPost", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Author")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("CreatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Description")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImageLink")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Title")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("UpdatedDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("BlogPosts");
+                });
+
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogPostBlogCategory", b =>
+                {
+                    b.Property<int>("BlogPostId")
+                        .HasColumnType("int")
+                        .HasColumnOrder(1);
+
+                    b.Property<int>("BlogCategoryId")
+                        .HasColumnType("int")
+                        .HasColumnOrder(0);
+
+                    b.Property<int>("Id")
+                        .HasColumnType("int");
+
+                    b.HasKey("BlogPostId", "BlogCategoryId");
+
+                    b.HasIndex("BlogCategoryId");
+
+                    b.ToTable("BlogPostBlogCategory");
+                });
+
             modelBuilder.Entity("cherrys_construction_mvc.Models.CallToActionMessage", b =>
                 {
                     b.Property<int>("Id")
@@ -834,6 +901,25 @@ namespace cherrys_construction_mvc.Migrations
                         .IsRequired();
                 });
 
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogPostBlogCategory", b =>
+                {
+                    b.HasOne("cherrys_construction_mvc.Models.BlogCategory", "BlogCategory")
+                        .WithMany("BlogPostBlogCategories")
+                        .HasForeignKey("BlogCategoryId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("cherrys_construction_mvc.Models.BlogPost", "BlogPost")
+                        .WithMany("BlogPostBlogCategories")
+                        .HasForeignKey("BlogPostId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("BlogCategory");
+
+                    b.Navigation("BlogPost");
+                });
+
             modelBuilder.Entity("cherrys_construction_mvc.Models.HeroSliderImage", b =>
                 {
                     b.HasOne("cherrys_construction_mvc.Models.HeroSlider", "HeroSlider")
@@ -895,6 +981,16 @@ namespace cherrys_construction_mvc.Migrations
                         .IsRequired();
 
                     b.Navigation("Project");
+                });
+
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogCategory", b =>
+                {
+                    b.Navigation("BlogPostBlogCategories");
+                });
+
+            modelBuilder.Entity("cherrys_construction_mvc.Models.BlogPost", b =>
+                {
+                    b.Navigation("BlogPostBlogCategories");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.HeroSlider", b =>
