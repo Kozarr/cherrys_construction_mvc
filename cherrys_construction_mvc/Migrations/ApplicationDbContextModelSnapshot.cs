@@ -702,16 +702,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("ArticleDescription")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("ArticleTitle")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("Description")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Icon")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("ImageLink")
