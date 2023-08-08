@@ -17,7 +17,7 @@ namespace cherrys_construction_mvc.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "7.0.8")
+                .HasAnnotation("ProductVersion", "7.0.10")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -241,7 +241,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("BlogCategories", (string)null);
+                    b.ToTable("BlogCategories");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.BlogPost", b =>
@@ -275,7 +275,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("BlogPosts", (string)null);
+                    b.ToTable("BlogPosts");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CallToActionMessage", b =>
@@ -308,7 +308,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CallToActionMessages", (string)null);
+                    b.ToTable("CallToActionMessages");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CallToActionSetting", b =>
@@ -339,7 +339,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("callToActionSettings", (string)null);
+                    b.ToTable("callToActionSettings");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyCertificate", b =>
@@ -359,7 +359,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyCertificates", (string)null);
+                    b.ToTable("CompanyCertificates");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyCertificateSetting", b =>
@@ -381,7 +381,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyCertificateSettings", (string)null);
+                    b.ToTable("CompanyCertificateSettings");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyInfo", b =>
@@ -433,7 +433,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyInfos", (string)null);
+                    b.ToTable("CompanyInfos");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyQuality", b =>
@@ -453,7 +453,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("companyQualities", (string)null);
+                    b.ToTable("companyQualities");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyQualitySetting", b =>
@@ -475,7 +475,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyQualitySettings", (string)null);
+                    b.ToTable("CompanyQualitySettings");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyStory", b =>
@@ -503,7 +503,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyStories", (string)null);
+                    b.ToTable("CompanyStories");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.CompanyValue", b =>
@@ -525,7 +525,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CompanyValues", (string)null);
+                    b.ToTable("CompanyValues");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.HeroSlider", b =>
@@ -547,7 +547,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("HeroSliders", (string)null);
+                    b.ToTable("HeroSliders");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.HeroSliderImage", b =>
@@ -562,14 +562,13 @@ namespace cherrys_construction_mvc.Migrations
                         .HasColumnType("int");
 
                     b.Property<string>("PathImage")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("HeroSliderId");
 
-                    b.ToTable("HeroSliderImages", (string)null);
+                    b.ToTable("HeroSliderImages");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.ImageModel", b =>
@@ -590,7 +589,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasIndex("ProjectId");
 
-                    b.ToTable("Images", (string)null);
+                    b.ToTable("Images");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.LegalDocument", b =>
@@ -609,7 +608,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("LegalDocuments", (string)null);
+                    b.ToTable("LegalDocuments");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.Member", b =>
@@ -637,7 +636,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Members", (string)null);
+                    b.ToTable("Members");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.Project", b =>
@@ -668,7 +667,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Projects", (string)null);
+                    b.ToTable("Projects");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.ProjectTag", b =>
@@ -688,7 +687,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasIndex("TagId");
 
-                    b.ToTable("ProjectTag", (string)null);
+                    b.ToTable("ProjectTag");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.Service", b =>
@@ -710,7 +709,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Services", (string)null);
+                    b.ToTable("Services");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.ServiceType", b =>
@@ -738,7 +737,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ServiceTypes", (string)null);
+                    b.ToTable("ServiceTypes");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.Tag", b =>
@@ -754,7 +753,7 @@ namespace cherrys_construction_mvc.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Tags", (string)null);
+                    b.ToTable("Tags");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.Testimony", b =>
@@ -788,7 +787,7 @@ namespace cherrys_construction_mvc.Migrations
                     b.HasIndex("ProjectId")
                         .IsUnique();
 
-                    b.ToTable("Testimonies", (string)null);
+                    b.ToTable("Testimonies");
                 });
 
             modelBuilder.Entity("cherrys_construction_mvc.Models.ApplicationUser", b =>
