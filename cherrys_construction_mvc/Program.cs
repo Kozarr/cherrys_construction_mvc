@@ -26,7 +26,7 @@ builder.Services.AddDbContextPool<ApplicationDbContext>(options =>
     options.UseModel(CompiledModels.ApplicationDbContextModel.Instance)
     .UseSqlServer(connectionString));
 
-//Identity Configuration for Microsoft SQL Server                                                                                          
+//Identity Configuration for Microsoft SQL Server
 builder.Services.AddIdentity<IdentityUser, IdentityRole>(options => options.SignIn.RequireConfirmedAccount = true)
     .AddDefaultTokenProviders()
     .AddEntityFrameworkStores<ApplicationDbContext>()
@@ -68,7 +68,9 @@ builder.Services.AddScoped(typeof(IReadRepository<>), typeof(EfRepository<>));
 
 //builder.Services.AddAutoMapper(typeof(AppMappingProfile));
 // AutoMapper
-builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
+builder.Services.AddAutoMapper(
+    configuration => configuration.LicenseKey = builder.Configuration["AutoMapper:LicenseKey"],
+    AppDomain.CurrentDomain.GetAssemblies());
 
 builder.Services.ConfigureApplicationCookie(options =>
 {
@@ -87,6 +89,8 @@ builder.Services.AddSession(options =>
 
 var app = builder.Build();
 
+await SeedDatabaseAsync(app);
+
 app.UseHttpsRedirection();
 
 // Configure the HTTP request pipeline.
@@ -102,8 +106,6 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-//SeedDatabase();
-
 app.UseAuthentication();
 app.UseAuthorization();
 
@@ -118,9 +120,9 @@ app.MapRazorPages();
 app.Run();
 
 
-void SeedDatabase()
+async Task SeedDatabaseAsync(WebApplication app)
 {
     using var scope = app.Services.CreateScope();
     var dbInitializer = scope.ServiceProvider.GetRequiredService<IDbInitializer>();
-    dbInitializer.Initialize();
+    await dbInitializer.InitializeAsync();
 }

@@ -108,7 +108,7 @@ namespace cherrys_construction_mvc.Services
         {
             var spec = new ProjectIncludeFullInfoSpecification(projectId);
 
-            var project = await _projectRepository.GetBySpecAsync(spec);
+            var project = await _projectRepository.FirstOrDefaultAsync(spec);
 
             return _mapper.Map<ProjectResponce>(project);
         }

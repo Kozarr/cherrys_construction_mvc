@@ -66,7 +66,7 @@ namespace cherrys_construction_mvc.Services
         public async Task<TestimonyResponce> GetTestimonyByIdAsync(int testimonyId)
         {
             var spec = new TestimonyIncludeFullInfoSpecification(testimonyId);
-            var testimony = await _testimonyRepository.GetBySpecAsync(spec);
+            var testimony = await _testimonyRepository.FirstOrDefaultAsync(spec);
             return _mapper.Map<TestimonyResponce>(testimony);
         }
 

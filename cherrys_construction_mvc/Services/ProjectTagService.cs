@@ -33,7 +33,7 @@ namespace cherrys_construction_mvc.Services
             var spec = new GetProjectTagDataByProjectId(projectId,tagId);
             if(spec != null)
             {
-                var item = await _projectTagRepository.GetBySpecAsync(spec);
+                var item = await _projectTagRepository.FirstOrDefaultAsync(spec);
                 if(item != null)
                 {
                     await _projectTagRepository.DeleteAsync(item);

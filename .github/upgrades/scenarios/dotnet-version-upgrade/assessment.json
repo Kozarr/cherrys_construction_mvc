@@ -1,0 +1,723 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-02T19:41:16.2943775Z",
+  "analysisEndTime": "2026-12-02T19:41:22.872752Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 7,
+      "incidents": 23,
+      "effort": 23
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 2,
+        "Optional": 4,
+        "Potential": 17,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 11,
+        "Project": 1,
+        "Api": 11
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+      "startingProject": true,
+      "issues": 6,
+      "storyPoints": 23,
+      "properties": {
+        "appName": "cherrys_construction_mvc",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net7.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 587,
+        "numberOfCodeFiles": 424,
+        "linesTotal": 180340,
+        "linesOfCode": 37334,
+        "totalApiScanned": 145983,
+        "minLinesOfCodeToChange": 11,
+        "maxLinesOfCodeToChange": 11
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "ee5b0566-5838-4b52-a41c-19d34c549f97",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Identity.EntityFrameworkCore, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.EntityFrameworkCore, and replace with new package Microsoft.AspNetCore.Identity.EntityFrameworkCore 10.0.15",
+              "protected": "Microsoft.AspNetCore.Identity.EntityFrameworkCore, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.EntityFrameworkCore, and replace with new package Microsoft.AspNetCore.Identity.EntityFrameworkCore 10.0.15"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.AspNetCore.Identity.EntityFrameworkCore, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.EntityFrameworkCore, and replace with new package Microsoft.AspNetCore.Identity.EntityFrameworkCore 10.0.15",
+            "protectedSnippet": "Microsoft.AspNetCore.Identity.EntityFrameworkCore, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.EntityFrameworkCore, and replace with new package Microsoft.AspNetCore.Identity.EntityFrameworkCore 10.0.15",
+            "label": "Microsoft.AspNetCore.Identity.EntityFrameworkCore 7.0.16",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageVersion": "7.0.16",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "1a183b84-6034-4f8f-b742-b6020a29b6d7",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Identity.UI, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.UI, and replace with new package Microsoft.AspNetCore.Identity.UI 10.0.15",
+              "protected": "Microsoft.AspNetCore.Identity.UI, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.UI, and replace with new package Microsoft.AspNetCore.Identity.UI 10.0.15"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.AspNetCore.Identity.UI, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.UI, and replace with new package Microsoft.AspNetCore.Identity.UI 10.0.15",
+            "protectedSnippet": "Microsoft.AspNetCore.Identity.UI, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Identity.UI, and replace with new package Microsoft.AspNetCore.Identity.UI 10.0.15",
+            "label": "Microsoft.AspNetCore.Identity.UI 7.0.16",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.UI",
+              "PackageVersion": "7.0.16",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d84dd31f-367c-4c6e-b362-78b9dff7ae86",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Design, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 10.0.15",
+              "protected": "Microsoft.EntityFrameworkCore.Design, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 10.0.15"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Design, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 10.0.15",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Design, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 10.0.15",
+            "label": "Microsoft.EntityFrameworkCore.Design 7.0.16",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Design",
+              "PackageVersion": "7.0.16",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3d6d0ce6-20d8-4d72-acce-6bdf3c3e9964",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.SqlServer, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.15",
+              "protected": "Microsoft.EntityFrameworkCore.SqlServer, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.15"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.SqlServer, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.15",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.SqlServer, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.15",
+            "label": "Microsoft.EntityFrameworkCore.SqlServer 7.0.16",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.SqlServer",
+              "PackageVersion": "7.0.16",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "174ebd72-d399-4f4d-913b-7a2c5a2a0ab5",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Tools, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.15",
+              "protected": "Microsoft.EntityFrameworkCore.Tools, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.15"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Tools, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.15",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Tools, 7.0.16\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.15",
+            "label": "Microsoft.EntityFrameworkCore.Tools 7.0.16",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Tools",
+              "PackageVersion": "7.0.16",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "15459a84-b5ab-40c1-8d13-e7beba537ccd",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 7.0.12\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+              "protected": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 7.0.12\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 7.0.12\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+            "protectedSnippet": "Microsoft.VisualStudio.Web.CodeGeneration.Design, 7.0.12\n\nRecommendation:\n\nRemove Microsoft.VisualStudio.Web.CodeGeneration.Design, and replace with new package Microsoft.VisualStudio.Web.CodeGeneration.Design 10.0.3",
+            "label": "Microsoft.VisualStudio.Web.CodeGeneration.Design 7.0.12",
+            "properties": {
+              "PackageId": "Microsoft.VisualStudio.Web.CodeGeneration.Design",
+              "PackageVersion": "7.0.12",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "05d242cd-9f36-474d-882e-e7da14a416a7",
+          "ruleId": "NuGet.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 13.0.3",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "13.0.3",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "381a7a0c-3638-40bd-9e38-b9c0a7477b5a",
+          "ruleId": "NuGet.0004",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AutoMapper, 13.0.1\n\nRecommendation:\n\nAutoMapper, 17.0.0",
+              "protected": "AutoMapper, 13.0.1\n\nRecommendation:\n\nAutoMapper, 17.0.0"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "AutoMapper, 13.0.1\n\nRecommendation:\n\nAutoMapper, 17.0.0",
+            "protectedSnippet": "AutoMapper, 13.0.1\n\nRecommendation:\n\nAutoMapper, 17.0.0",
+            "label": "AutoMapper 13.0.1",
+            "properties": {
+              "PackageId": "AutoMapper",
+              "PackageVersion": "13.0.1",
+              "PackageNewVersion": "17.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9f4aabb0-2093-4cb5-8f5f-8df1b6478564",
+          "ruleId": "NuGet.0004",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MimeKit, 4.4.0\n\nRecommendation:\n\nMimeKit, 5.0.0",
+              "protected": "MimeKit, 4.4.0\n\nRecommendation:\n\nMimeKit, 5.0.0"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "MimeKit, 4.4.0\n\nRecommendation:\n\nMimeKit, 5.0.0",
+            "protectedSnippet": "MimeKit, 4.4.0\n\nRecommendation:\n\nMimeKit, 5.0.0",
+            "label": "MimeKit 4.4.0",
+            "properties": {
+              "PackageId": "MimeKit",
+              "PackageVersion": "4.4.0",
+              "PackageNewVersion": "5.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d7db659d-6043-4f6f-8719-d6f953a11777",
+          "ruleId": "NuGet.0004",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "SixLabors.ImageSharp, 3.1.3\n\nRecommendation:\n\nSixLabors.ImageSharp, 4.1.4",
+              "protected": "SixLabors.ImageSharp, 3.1.3\n\nRecommendation:\n\nSixLabors.ImageSharp, 4.1.4"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "SixLabors.ImageSharp, 3.1.3\n\nRecommendation:\n\nSixLabors.ImageSharp, 4.1.4",
+            "protectedSnippet": "SixLabors.ImageSharp, 3.1.3\n\nRecommendation:\n\nSixLabors.ImageSharp, 4.1.4",
+            "label": "SixLabors.ImageSharp 3.1.3",
+            "properties": {
+              "PackageId": "SixLabors.ImageSharp",
+              "PackageVersion": "3.1.3",
+              "PackageNewVersion": "4.1.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "317c770a-3452-446f-a43e-1dda9340f9a8",
+          "ruleId": "NuGet.0004",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "TinyMCE, 6.8.3\n\nRecommendation:\n\nTinyMCE, 8.11.0",
+              "protected": "TinyMCE, 6.8.3\n\nRecommendation:\n\nTinyMCE, 8.11.0"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "TinyMCE, 6.8.3\n\nRecommendation:\n\nTinyMCE, 8.11.0",
+            "protectedSnippet": "TinyMCE, 6.8.3\n\nRecommendation:\n\nTinyMCE, 8.11.0",
+            "label": "TinyMCE 6.8.3",
+            "properties": {
+              "PackageId": "TinyMCE",
+              "PackageVersion": "6.8.3",
+              "PackageNewVersion": "8.11.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "4e5429e7-3b54-4b00-9152-6525f61a5c2d",
+          "ruleId": "Project.0002",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net7.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net7.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+            "snippet": "Current target framework: net7.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net7.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net7.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "eb899c70-7f81-466d-9641-83a6e0ed6f8c",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": ": base(options)",
+              "protected": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Data\\ApplicationDbContext.cs",
+            "snippet": ": base(options)",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)",
+            "label": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "2462"
+            },
+            "line": 8,
+            "column": 84
+          }
+        },
+        {
+          "incidentId": "be0565a9-9073-42cd-a7d3-5492174c7997",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": ": base(options)",
+              "protected": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Data\\ApplicationDbContext.cs",
+            "snippet": ": base(options)",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)",
+            "label": "M:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "2462"
+            },
+            "line": 8,
+            "column": 84
+          }
+        },
+        {
+          "incidentId": "e74fcb79-6d52-46ee-9cc8-03313f5ce675",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "IdentityDbContext",
+              "protected": "T:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Data\\ApplicationDbContext.cs",
+            "snippet": "IdentityDbContext",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext",
+            "label": "T:Microsoft.AspNetCore.Identity.EntityFrameworkCore.IdentityDbContext",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "2462"
+            },
+            "line": 6,
+            "column": 40
+          }
+        },
+        {
+          "incidentId": "4098e05d-e43d-4055-8ee2-cbf0ffbd8fbc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "StringValidator",
+              "protected": "M:System.Configuration.StringValidatorAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Models\\CallToActionMessage.cs",
+            "snippet": "StringValidator",
+            "protectedSnippet": "M:System.Configuration.StringValidatorAttribute.#ctor",
+            "label": "M:System.Configuration.StringValidatorAttribute.#ctor",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3",
+              "CharCount": "843"
+            },
+            "line": 18,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "4b606de2-7f29-42cd-b427-04b7f2f59746",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "StringValidator",
+              "protected": "T:System.Configuration.StringValidatorAttribute"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Models\\CallToActionMessage.cs",
+            "snippet": "StringValidator",
+            "protectedSnippet": "T:System.Configuration.StringValidatorAttribute",
+            "label": "T:System.Configuration.StringValidatorAttribute",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3",
+              "CharCount": "843"
+            },
+            "line": 18,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "dcb82f34-9372-4899-94e3-7aacb852c605",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: Exception diagnostics are suppressed when IExceptionHandler.TryHandleAsync returns true ",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "app.UseExceptionHandler(\u0022/User/Home/Error\u0022);",
+              "protected": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "app.UseExceptionHandler(\u0022/User/Home/Error\u0022);",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)",
+            "label": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)",
+            "properties": {
+              "CharCount": "5199"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/aspnet-core/10/exception-handler-diagnostics-suppressed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 94,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "35608978-01f9-4961-9d04-bcc032017bb7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "properties": {
+              "CharCount": "5199"
+            },
+            "line": 70,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "39cca478-7894-41be-810b-9809401f5e5f",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "5199"
+            },
+            "line": 29,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "52b6f59d-1180-47bb-8400-9839a5d64691",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.EntityFrameworkCore, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions.AddEntityFrameworkStores\u0060\u00601(Microsoft.AspNetCore.Identity.IdentityBuilder)"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions.AddEntityFrameworkStores\u0060\u00601(Microsoft.AspNetCore.Identity.IdentityBuilder)",
+            "label": "M:Microsoft.Extensions.DependencyInjection.IdentityEntityFrameworkBuilderExtensions.AddEntityFrameworkStores\u0060\u00601(Microsoft.AspNetCore.Identity.IdentityBuilder)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "5199"
+            },
+            "line": 29,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "015a38d6-ba93-4365-ae61-b3a805a9ba0a",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.UI, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.UI, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+              "protected": "T:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions",
+            "label": "T:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.UI",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "5199"
+            },
+            "line": 29,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "3b19b62a-f1b0-4c7f-9765-39883ccab411",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Identity.UI, 8.0.6. Add package reference to Microsoft.AspNetCore.Identity.UI, 8.0.6",
+          "projectPath": "cherrys_construction_mvc\\cherrys_construction_mvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+              "protected": "M:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions.AddDefaultUI(Microsoft.AspNetCore.Identity.IdentityBuilder)"
+            },
+            "kind": "File",
+            "path": "cherrys_construction_mvc\\Program.cs",
+            "snippet": "builder.Services.AddIdentity\u003CIdentityUser, IdentityRole\u003E(options =\u003E options.SignIn.RequireConfirmedAccount = true)\r\n    .AddDefaultTokenProviders()\r\n    .AddEntityFrameworkStores\u003CApplicationDbContext\u003E()\r\n    .AddDefaultUI();",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions.AddDefaultUI(Microsoft.AspNetCore.Identity.IdentityBuilder)",
+            "label": "M:Microsoft.AspNetCore.Identity.IdentityBuilderUIExtensions.AddDefaultUI(Microsoft.AspNetCore.Identity.IdentityBuilder)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Identity.UI",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "5199"
+            },
+            "line": 29,
+            "column": 0
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "4b606de2-7f29-42cd-b427-04b7f2f59746",
+            "4098e05d-e43d-4055-8ee2-cbf0ffbd8fbc"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "LegacyConfiguration": {
+      "id": "LegacyConfiguration",
+      "isFeature": false,
+      "description": "Legacy XML-based configuration system (app.config/web.config) that has been replaced by a more flexible configuration model in .NET Core. The old system was rigid and XML-based. Migrate to Microsoft.Extensions.Configuration with JSON/environment variables; use System.Configuration.ConfigurationManager NuGet package as interim bridge if needed.",
+      "label": "Legacy Configuration System",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Configuration in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341702",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

@@ -30,33 +30,19 @@ namespace cherrys_construction_mvc.DbInitializer
             _logger = logger;
         }
 
-        public async void Initialize()
+        public async Task InitializeAsync()
         {
-            // apply migrations if they are not applied
-            try
+            if ((await _context.Database.GetPendingMigrationsAsync()).Any())
             {
-                //if this is true - we have some migrations that have not been applied to the database
-                if (_context.Database.GetPendingMigrations().Any())
-                {
-                    _context.Database.Migrate();
-                }
+                await _context.Database.MigrateAsync();
             }
-            catch (Exception)
+
+            if (!await _roleManager.RoleExistsAsync(StaticDetails.Role_Admin))
             {
-                throw;
-            }
-            //create roles if they are none
-            // Creating Roles Here
-            if (!_roleManager.RoleExistsAsync(StaticDetails.Role_Admin).GetAwaiter().GetResult())
-            {
-                _roleManager.CreateAsync(new IdentityRole(StaticDetails.Role_Admin)).GetAwaiter().GetResult();
-                _roleManager.CreateAsync(new IdentityRole(StaticDetails.Role_Employee)).GetAwaiter().GetResult();
+                EnsureSucceeded(await _roleManager.CreateAsync(new IdentityRole(StaticDetails.Role_Admin)), "create admin role");
+                EnsureSucceeded(await _roleManager.CreateAsync(new IdentityRole(StaticDetails.Role_Employee)), "create employee role");
 
-                // if role are not created, then create admin user
-
-
-                // 1.Creating The Admin User
-                _userManager.CreateAsync(new ApplicationUser
+                EnsureSucceeded(await _userManager.CreateAsync(new ApplicationUser
                 {
                     UserName = "admin@site.com",
                     Email = "admin@site.com",
@@ -67,23 +53,28 @@ namespace cherrys_construction_mvc.DbInitializer
                     City = "City",
                     State = "TS",
                     EmailConfirmed = true,
-                }, "Admin789*").GetAwaiter().GetResult();
+                }, "Admin789*"), "create initial admin user");
 
-                // 2. Finding the user in Database
-                ApplicationUser user = _context.ApplicationUsers.FirstOrDefault(u => u.Email == "admin@site.com");
+                var user = await _context.ApplicationUsers.FirstOrDefaultAsync(u => u.Email == "admin@site.com");
 
-                if (user != null)
+                if (user is not null)
                 {
-                    // 3. Assiging the Admin Role - to the new Admin Account
-                    _userManager.AddToRoleAsync(user, StaticDetails.Role_Admin).GetAwaiter().GetResult();
+                    EnsureSucceeded(await _userManager.AddToRoleAsync(user, StaticDetails.Role_Admin), "assign admin role");
                 }
                 else
                 {
                     _logger.LogInformation("Could not find initialize user to give role privileges");
                 }
-
             }
-            return;
+        }
+
+        private static void EnsureSucceeded(IdentityResult result, string operation)
+        {
+            if (!result.Succeeded)
+            {
+                var errors = string.Join("; ", result.Errors.Select(error => error.Description));
+                throw new InvalidOperationException($"Failed to {operation}: {errors}");
+            }
         }
     }
 }
