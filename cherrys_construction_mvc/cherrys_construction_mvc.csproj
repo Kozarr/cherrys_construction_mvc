@@ -80,7 +80,7 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="SendGrid" Version="9.29.3" />
     <PackageReference Include="SixLabors.ImageSharp" Version="4.1.4" />
-    <PackageReference Include="TinyMCE" Version="8.11.0" ExcludeAssets="build" />
+    <PackageReference Include="TinyMCE" Version="8.11.1" ExcludeAssets="build" />
   </ItemGroup>
 
   <ItemGroup>
