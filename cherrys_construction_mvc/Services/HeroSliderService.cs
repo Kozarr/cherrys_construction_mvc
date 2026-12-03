@@ -77,7 +77,7 @@ namespace cherrys_construction_mvc.Services
         public async Task<HeroSliderResponce> GetHeroSliderByIdAsync(int heroSliderId)
         {
             var spec = new HeroSliderIncludeFullInfoSpecification(heroSliderId);
-            var heroSlider = await _heroSliderRepository.GetBySpecAsync(spec);
+            var heroSlider = await _heroSliderRepository.FirstOrDefaultAsync(spec);
 
             return _mapper.Map<HeroSliderResponce>(heroSlider);
         }

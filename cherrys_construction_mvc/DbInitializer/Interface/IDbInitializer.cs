@@ -8,6 +8,6 @@ namespace cherrys_construction_mvc.DbInitializer.Interface
 {
     public interface IDbInitializer
     {
-        void Initialize();
+        Task InitializeAsync();
     }
 }
