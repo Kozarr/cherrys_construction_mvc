@@ -197,6 +197,8 @@ namespace cherrys_construction_mvc.Mapper
             _ = CreateMap<CompanyQualitySetting, CompanyQualitySettingRequest>();
             _ = CreateMap<CompanyQualitySettingRequest, CompanyQualitySetting>();
 
+            _ = CreateMap<CompanyQualitySettingRequest, CompanyQualitiySettingResponce>().ReverseMap();
+
             _ = CreateMap<CompanyQualitySetting, CompanyQualitiySettingResponce>();
             _ = CreateMap<CompanyQualitiySettingResponce, CompanyQualitySetting>();
 

@@ -54,7 +54,7 @@
                         <div class="col-sm-6 mb-3">
                             <label asp-for="ServiceTypeId" />
                             <select asp-for="ServiceTypeId" class="form-select" disabled>
-                            <option >@Model.ServiceType.Title</option>
+                                <option>@(Model.ServiceType?.Title ?? "Unknown")</option>
                             </select>
                         </div>
 
@@ -64,7 +64,7 @@
                         </div>
 
                         <div class="p-3 mb-3">
-                            @if (Model.Images.Any())
+                            @if (Model.Images != null && Model.Images.Any())
                             {
                                 <div class="row d-flex p-2">
                                     @foreach (var image in Model.Images)

@@ -158,13 +158,7 @@ namespace cherrys_construction_mvc.Areas.Admin.Controllers
                 editRequest.Description = project.Description;
                 editRequest.ProjectEndDate = project.ProjectEndDate;
                 editRequest.ProjectStartDate = project.ProjectStartDate;
-                if(project.Images != null)
-                {
-                    if (project.Images.Any())
-                    {
-                        editRequest.Images = project.Images;
-                    }
-                }
+                editRequest.Images = project.Images ?? new List<ImageResponce>();
             }
             var tagsData = await _tagService.GetTagsAsync();
 

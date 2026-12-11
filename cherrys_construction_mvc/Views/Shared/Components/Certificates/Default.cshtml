@@ -14,8 +14,8 @@
                     {
                         string imageLink = Model.CertSettings.ImageLink.Remove(0, 8);
                         string image = ("~/images/" + imageLink);
-                        <div class="col-lg-6 img-bg" style="background-image: url('@Url.Content(image)');" data-aos="zoom-in" data-aos-delay="100"></div>
-                        <div class="col-lg-5 d-flex flex-column justify-content-center">
+                        <div class="col-lg-4 img-bg" style="max-height:600px; background-image: url('@Url.Content(image)');" data-aos="zoom-in" data-aos-delay="100"></div>
+                        <div class="col-lg-8 d-flex flex-column justify-content-center">
                             @if (Model.CertSettings != null)
                             {
                                 <h3>@Model.CertSettings.Title</h3>
@@ -29,7 +29,7 @@
                                     {
                                         <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="100">
                                             <div>
-                                                <h4><a class="stretched-link">@item.Title</a></h4>
+                                                <h4 class="bi bi-patch-check-fill"><a class="stretched-link"><span> </span>@item.Title</a></h4>
                                                 <p>@Html.Raw(item.Description)</p>
                                             </div>
                                         </div>

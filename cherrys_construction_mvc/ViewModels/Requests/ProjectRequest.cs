@@ -33,7 +33,7 @@ namespace cherrys_construction_mvc.ViewModels.Requests
         [ValidateNever]
         public List<TagItem>? Tags { get; set; }
         [ValidateNever]
-        public List<ImageResponce>? Images { get; set; }
+        public List<ImageResponce>? Images { get; set; } = new();
 
     }
 }

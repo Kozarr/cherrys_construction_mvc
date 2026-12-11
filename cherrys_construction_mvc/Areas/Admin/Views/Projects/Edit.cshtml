@@ -106,7 +106,7 @@
                             </div>
 
                             <div class="p-3 mb-3">
-                                @if (Model.Images.Any())
+                                @if (Model.Images != null && Model.Images.Any())
                                 {
                                     <div class="row d-flex p-2">
                                         @foreach (var image in Model.Images)
